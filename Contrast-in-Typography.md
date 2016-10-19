@@ -1,0 +1,1 @@
+Contrast in design: https://backchannel.com/how-the-web-became-unreadable-a781ddc711b6#.762nz0mt7 reminds me of KL's urging about how you should desaturate and make sure your constrast is working first before you color. 

@@ -1,0 +1,1 @@
+https://www.crummy.com/writing/speaking/2015-RESTFest/ - library ebooks. Making some infrastructure and using open standards to make it less insane

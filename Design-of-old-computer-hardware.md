@@ -1,0 +1,1 @@
+Mothballed NASA launch sites are gorgeous: https://medium.com/vantage/mothballed-launch-sites-stand-as-monuments-to-the-us-space-program-32c2ed7666ad#.ci2lci4nx

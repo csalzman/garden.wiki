@@ -1,0 +1,1 @@
+http://videogamesdensetsu.tumblr.com/post/149092824100/the-sega-digitizer-system-a-tool-used-by-graphic - Sega digitzier system. Reminds me of what T.B. used to work on at Ford with the 3d pen system
